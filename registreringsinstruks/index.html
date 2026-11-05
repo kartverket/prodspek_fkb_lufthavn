@@ -439,7 +439,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <h1>Registreringsinstruks: Fotogrammetrisk FKB-Lufthavn</h1>
 <div class="details">
 <span id="author" class="author">Geovekst</span><br>
-<span id="revdate">5.1 - 2027-01-01</span>
+<span id="revdate">6.0 - 2027-01-01</span>
 </div>
 <div id="toc" class="toc2">
 <div id="toctitle">Innholdsfortegnelse</div>
@@ -493,7 +493,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </table>
 </div>
 <div class="paragraph">
-<p><strong>Publisert</strong>: 2026-12-XX<br></p>
+<p><strong>Publisert</strong>: 2026-11-15<br></p>
 </div>
 <div class="paragraph">
 <p><a href="https://kartverket.no/geodataarbeid/geovekst">Geovekst-samarbeidet</a> er eier og faglig ansvarlig for spesifikasjonen.</p>
@@ -513,20 +513,20 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <p>Dette dokumentet er en registreringsinstruks for fotogrammetrisk ajourhold av FKB-Lufthavn.</p>
 </div>
 <div class="paragraph">
-<p>For lufthavner der Avinor er dataeier benyttes normalt en mer detaljert produduktspesifikasjon for datafangst.
-Fotogrammetrisk FKB-Lufthavn omfatter et begrenset utvalg av objekttyper skal registreres i prosjekter hvor Avinor ikke er deltaker.</p>
+<p>Fotogrammetrisk FKB-Lufthavn omfatter et begrenset utvalg av objekttyper skal registreres i kartleggingsprosjekter gjennom Geovekst.
+For mer detaljert kartlegging av lufthavner av eieren av lufthavna (Avinor, Forsvaret eller private) brukes normalt Avinors produktspesifikasjon for datafangst.</p>
 </div>
 <div class="paragraph">
-<p>For full beskrivelse av FKB-Lufthavn og detaljer rundt modellering og UML-modeller henvises det til Produktspesifikasjon FKB-Lufthavn 5.1: <a href="https://sosi.geonorge.no/produktspesifikasjoner/FKB-Lufthavn" class="bare">https://sosi.geonorge.no/produktspesifikasjoner/FKB-Lufthavn</a></p>
+<p>For full beskrivelse av FKB-Lufthavn og detaljer rundt modellering og UML-modeller henvises det til Produktspesifikasjon FKB-Lufthavn 6.0: <a href="https://sosi.geonorge.no/produktspesifikasjoner/FKB-Lufthavn" class="bare">https://sosi.geonorge.no/produktspesifikasjoner/FKB-Lufthavn</a></p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_endringslogg">1.2. Endringslogg</h3>
 <div class="paragraph">
-<p>Se produktspesifikasjon for FKB-Lufthavn 5.1 for en oversikt over endringer siden FKB-Lufthavn 5.0.</p>
+<p>Se produktspesifikasjon for FKB-Lufthavn 6.0 for en oversikt over endringer siden FKB-Lufthavn 5.0.</p>
 </div>
 <div class="paragraph">
-<p>I forbindelse med innføring av FKB-Lufthavn 5.1 er det gjort en rekke justeringer i spesifikasjonen for å få bedre samsvar med Avinors spesifikasjoner for Lufthavn.
+<p>I forbindelse med innføring av FKB-Lufthavn 6.0 er det gjort en rekke justeringer i spesifikasjonen for å få bedre samsvar med Avinors spesifikasjoner for Lufthavn.
 Objekttypene som registreres i FKB-Lufthavn skal registreres på samme måte som de tilsvarende objektene hos Avinor.</p>
 </div>
 <div class="ulist">
@@ -538,7 +538,7 @@ Objekttypene som registreres i FKB-Lufthavn skal registreres på samme måte som
 <p>Objekttype Taksebanegrense utgår og i stedet registreres objekttype Taksebane med heleid flategeometri.</p>
 </li>
 <li>
-<p>Objekttype Oppstillingsplass er innført.</p>
+<p>Objekttype Oppstillingsplattform er innført.</p>
 </li>
 <li>
 <p>Presiseringer om registrering av Lufthavnlys og Helikopterlandingsplass</p>
@@ -565,7 +565,8 @@ Objekttypene som registreres i FKB-Lufthavn skal registreres på samme måte som
 <p>Det er kun klassifisering av objekttype og registering av geometri med metadata (kvalitet og dato) som gjøres ved fotogrammetrisk kartlegging dersom ikke annet er avtalt.</p>
 </div>
 <div class="paragraph">
-<p>For heleid flategeometri (Rullebane og Taksebane) må krav til stedfestingsnøyaktighet oppfattes som om det gjelder avgrensningen av flateobjektet. Kodingen med posisjonskvalitet på objektene skal gjenspeile det som er registrert.
+<p>For heleid flategeometri (Rullebane, Taksebane og Oppstillingsplattform) må krav til stedfestingsnøyaktighet oppfattes som om det gjelder avgrensningen av flateobjektet.
+Kodingen med posisjonskvalitet på objektene skal gjenspeile det som er registrert.
 Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den minst nøyaktige delen av avgrensningen til flata.</p>
 </div>
 <div style="page-break-after: always;"></div>
@@ -781,7 +782,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 <p>Taksebaner skal normalt v&#230;re knyttet til en Rullebane og/eller en Oppstillingsplattform. I overgangen mellom Taksebane og Rullebane/Oppstillingsplattform skal det benyttes lik avgrensning (ikke overlapp eller gap mellom flatene)</p>
 </div>
 <div class="paragraph">
-<p>Registreres ytterkant taksebaneoppmerking. Der det ikke er oppmerking registreres asfaltkant.</p>
+<p>Taksebane avgrenses av ytterkant taksebaneoppmerking. Der det ikke er oppmerking registreres asfaltkant.</p>
 </div>
 <div class="paragraph">
 <p>Taksebane kan ogs&#229; ligge mellom rullebaner eller langs rullebane. Det kan ogs&#229; v&#230;re taksebane i omr&#229;det utenfor rullebanen ved snuplass i enden av rullebanen (vendehammeren).</p>
@@ -983,7 +984,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 <p>Oppstillingsplattform vil vanligvis v&#230;re knyttet til en eller flere Taksebaner. I overgangen mellom Oppstillingsplattform og Taksebane skal det benyttes lik avgrensning (ikke overlapp eller gap mellom flatene)</p>
 </div>
 <div class="paragraph">
-<p>Oppstillingsplattformen starter ofte ved &#171;Grense for man&#248;vreringsomr&#229;de&#187; eller &#171;Venteposisjon&#187; og f&#248;res fram til oppstillingsplattformkant, bygninger eller sikkerhetslinje. Der det ikke er kantoppmerking kan det registreres langs ytterkant av fast dekke dersom det er en naturlig kant p&#229; oppstillingsplattformen.</p>
+<p>Oppstillingsplattformen starter ofte ved &#171;Grense for man&#248;vreringsomr&#229;de&#187; (tykk r&#248;dmalt linje med hvit kontrastmaling p&#229; begge sider) eller &#171;Venteposisjon&#187; (to heltrukne gulmalte linjer og to gulmalte stiplede linjer) og f&#248;res fram til oppstillingsplattformkant, bygninger eller sikkerhetslinje. Der det ikke er kantoppmerking kan det registreres langs ytterkant av fast dekke dersom det er en naturlig kant p&#229; oppstillingsplattformen.</p>
 </div>
 <hr>
 <div class="imageblock">
@@ -1017,7 +1018,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </tr>
 <tr>
 <th class="tableblock halign-left valign-top"><p class="tableblock">FKB grunnrissreferanse</p></th>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Langside: Ytterkant oppmerking kantstripe,Kortside: Gjennom Terskelpunktet (LufthavnFastmerke) evt. midten oppmerking terskelbar</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Oppmerking, dekkekant</p></td>
 </tr>
 <tr>
 <th class="tableblock halign-left valign-top"><p class="tableblock">FKB høydereferanse</p></th>
@@ -1212,7 +1213,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </tr>
 <tr>
 <th class="tableblock halign-left valign-top"><p class="tableblock">FKB grunnrissreferanse</p></th>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Oppmerking</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Oppmerking, dekkekant</p></td>
 </tr>
 <tr>
 <th class="tableblock halign-left valign-top"><p class="tableblock">FKB høydereferanse</p></th>
@@ -1364,7 +1365,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </div>
 <h4 id="_tilleggsinformasjon_for_fotogrammetrisk_registrering_5" class="discrete">Tilleggsinformasjon for fotogrammetrisk registrering</h4>
 <div class="paragraph">
-<p>Alle lufthavnlys klassifiseres som Annen lufthavnbelysning (..LHLYSTYPE 99) dersom det ikke blir levert manus for klassifisering i de forskjellige lufthavnlystypene.</p>
+<p>Alle nye lufthavnlys klassifiseres som Annen lufthavnbelysning (..LHLYSTYPE 99) dersom det ikke blir levert manus for klassifisering i de forskjellige lufthavnlystypene. Ved fotogrammetrisk ajourhold skal kode for lufthavnlys fra tidligere kartlagt Lufthavnlys-objekt beholdes.</p>
 </div>
 <div class="paragraph">
 <p>I kartleggingsprosjekter der Avinor (lufthavneier) ikke deltar som oppdragsgiver skal det, hvis annet ikke avtales, kun registreres lufthavnlys utenfor lufthavnen.</p>
@@ -1539,7 +1540,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 <h4 id="_presiseringer_til_beskrivelsen_av_kodelistekoder" class="discrete">Presiseringer til beskrivelsen av kodelistekoder</h4>
 <h5 id="_lufthavnlystype_kodenavn_annen_lufthavnbelysning" class="discrete">Lufthavnlystype - Kodenavn: Annen lufthavnbelysning</h5>
 <div class="paragraph">
-<p><strong>Definisjon:</strong> Alle lufthavnlys registreres med denne koden dersom det ikke er levert manus for klassifisering</p>
+<p><strong>Definisjon:</strong> Lystypekode 99: Alle lufthavnlys registreres med denne koden dersom det ikke er levert manus for klassifisering</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -1549,7 +1550,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </div>
 <h5 id="_lufthavnlystype_kodenavn_hinderlys" class="discrete">Lufthavnlystype - Kodenavn: Hinderlys</h5>
 <div class="paragraph">
-<p><strong>Definisjon:</strong> Lys p&#229; p&#229; objekter som kan v&#230;re til hinder for luftfart&#248;yer p&#229; bakken, landing/letting eller i lufta. Hinderlysene kan ligge p&#229; terrenget eller v&#230;re montert i stolper, master, bygninger eller andre konstruksjoner.</p>
+<p><strong>Definisjon:</strong> Lystypekode 54: Lys p&#229; p&#229; objekter som kan v&#230;re til hinder for luftfart&#248;yer p&#229; bakken, landing/letting eller i lufta. Hinderlysene kan ligge p&#229; terrenget eller v&#230;re montert i stolper, master, bygninger eller andre konstruksjoner.</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -1559,17 +1560,17 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </div>
 <h5 id="_lufthavnlystype_kodenavn_innflygningsblinkfyr" class="discrete">Lufthavnlystype - Kodenavn: Innflygningsblinkfyr</h5>
 <div class="paragraph">
-<p><strong>Definisjon:</strong> Innflygingsblinkfyr kan v&#230;re plassert p&#229; samme stolpe som innflygingslysene, eller st&#229; separat, men vil uansett st&#229; p&#229; linje i forlengelse av rullebanens senterlinje</p>
+<p><strong>Definisjon:</strong> Lystypekode 16: Innflygingsblinkfyr kan v&#230;re plassert p&#229; samme stolpe som innflygingslysene, eller st&#229; separat, men vil uansett st&#229; p&#229; linje i forlengelse av rullebanens senterlinje</p>
 </div>
 <div class="imageblock">
 <div class="content">
 <a class="image" href="figurer/blinkfyr.png"><img src="figurer/blinkfyr.png" alt="blinkfyr"></a>
 </div>
-<div class="title">Figur 13. Figur som viser typisk plassering av blinkfyr (lystype 16) og innflygningslys med høy (lystype 14) og lav (lystype 14) intensitet</div>
+<div class="title">Figur 13. Figur som viser typisk plassering av blinkfyr (lystype 16) og innflygningslys med høy (lystype 14) og lav (lystype 15) intensitet</div>
 </div>
 <h5 id="_lufthavnlystype_kodenavn_sirklingslys" class="discrete">Lufthavnlystype - Kodenavn: Sirklingslys</h5>
 <div class="paragraph">
-<p><strong>Definisjon:</strong> Lys som visuelt leder piloten i rett kurs under sirklingsprosedyrer, farge hvit blinklys eller fast gult lys.</p>
+<p><strong>Definisjon:</strong> Lystypekode 12: Lys som visuelt leder piloten i rett kurs under sirklingsprosedyrer, farge hvit blinklys eller fast gult lys.</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -1579,7 +1580,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </div>
 <h5 id="_lufthavnlystype_kodenavn_innflygningsledelys" class="discrete">Lufthavnlystype - Kodenavn: Innflygningsledelys</h5>
 <div class="paragraph">
-<p><strong>Definisjon:</strong> Gir en forsterket visuell referanse langs en spesiell innflygingsl&#248;ype, f.eks for &#229; unng&#229; hinder.</p>
+<p><strong>Definisjon:</strong> Lystypekode 13: Gir en forsterket visuell referanse langs en spesiell innflygingsl&#248;ype, f.eks for &#229; unng&#229; hinder.</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -1589,7 +1590,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </div>
 <h5 id="_lufthavnlystype_kodenavn_innflygningslys_høy_intensitet" class="discrete">Lufthavnlystype - Kodenavn: Innflygningslys, høy intensitet</h5>
 <div class="paragraph">
-<p><strong>Definisjon:</strong> Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). H&#248;yintense lys peker i innflyingsretningen.</p>
+<p><strong>Definisjon:</strong> Lystypekode 14: Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). H&#248;yintense lys peker i innflyingsretningen.</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -1599,7 +1600,7 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 </div>
 <h5 id="_lufthavnlystype_kodenavn_innflygningslys_lav_intensitet" class="discrete">Lufthavnlystype - Kodenavn: Innflygningslys, lav intensitet</h5>
 <div class="paragraph">
-<p><strong>Definisjon:</strong> Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). Lavintense lys sitter litt bak og opp for de h&#248;yintense.</p>
+<p><strong>Definisjon:</strong> Lystypekode 15: Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). Lavintense lys sitter litt bak og opp for de h&#248;yintense.</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -1661,6 +1662,13 @@ Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den mi
 <td class="tableblock halign-left valign-top"><p class="tableblock">NS-EN ISO19157:2013/026/1</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">0 feil</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Egenkryssinger skal ikke forekomme i FKB-Lufthavn</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Topologisk konsistens</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Antall ulovlige småpolygoner</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">NS-EN ISO19157:2013/025/1</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">0 feil</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Overlapp mellom flater med heleid flategeometri skal ikke forekomme</p></td>
 </tr>
 </tbody>
 </table>
@@ -1868,7 +1876,7 @@ Nedenfor følger en oversikt over hvilken klasse objekttypene i FKB-Lufthavn til
 <td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Oppstillingsplass</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Oppstillingsplattform</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">2</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">2</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">1</p></td>
@@ -2063,7 +2071,7 @@ av denne lisensen og ikke kan viderebrukes</p>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-10-12 12:25:37 +0200
+Last updated 2026-11-05 09:41:12 +0100
 </div>
 </div>
 </body>

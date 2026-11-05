@@ -1,13 +1,13 @@
 :datasett: FKB-Lufthavn
-:versjon: 5.1
+:versjon: 6.0
 :underversjon: 2027-01-01
-:publisert: 2026-12-XX
+:publisert: 2026-11-15
 :reginstr-type: Fotogrammetrisk
 // Forrige versjon av dokumentet
 :versjon-erstatter: 5.0
 :underversjon-erstatter: 2024-01-01
 // Ny(siste) versjon av dokumentet. Verdiene skal være like versjon/underversjon unntatt for "erstattet-av" dokumenter 
-:versjon-ny: 5.1
+:versjon-ny: 6.0
 :underversjon-ny: 2027-01-01
 // Dokumentstatus styrer skriving av dokument metadata i filhode.adoc. 1 - Gyldig, 2 - Høring, 3 - Erstattet
 :dokumentstatus: 2
@@ -22,22 +22,22 @@ include::../felles_reginst/filhode.adoc[]
 === Innledning
 Dette dokumentet er en registreringsinstruks for fotogrammetrisk ajourhold av FKB-Lufthavn. 
 
-For lufthavner der Avinor er dataeier benyttes normalt en mer detaljert produduktspesifikasjon for datafangst. 
-Fotogrammetrisk FKB-Lufthavn omfatter et begrenset utvalg av objekttyper skal registreres i prosjekter hvor Avinor ikke er deltaker. 
+Fotogrammetrisk FKB-Lufthavn omfatter et begrenset utvalg av objekttyper skal registreres i kartleggingsprosjekter gjennom Geovekst. 
+For mer detaljert kartlegging av lufthavner av eieren av lufthavna (Avinor, Forsvaret eller private) brukes normalt Avinors produktspesifikasjon for datafangst. 
 
-For full beskrivelse av FKB-Lufthavn og detaljer rundt modellering og UML-modeller henvises det til Produktspesifikasjon FKB-Lufthavn 5.1: {prodspek-url}
+For full beskrivelse av FKB-Lufthavn og detaljer rundt modellering og UML-modeller henvises det til Produktspesifikasjon FKB-Lufthavn 6.0: {prodspek-url}
 
 
 === Endringslogg
 
-Se produktspesifikasjon for FKB-Lufthavn 5.1 for en oversikt over endringer siden FKB-Lufthavn 5.0. 
+Se produktspesifikasjon for FKB-Lufthavn 6.0 for en oversikt over endringer siden FKB-Lufthavn 5.0. 
 
-I forbindelse med innføring av FKB-Lufthavn 5.1 er det gjort en rekke justeringer i spesifikasjonen for å få bedre samsvar med Avinors spesifikasjoner for Lufthavn. 
+I forbindelse med innføring av FKB-Lufthavn 6.0 er det gjort en rekke justeringer i spesifikasjonen for å få bedre samsvar med Avinors spesifikasjoner for Lufthavn. 
 Objekttypene som registreres i FKB-Lufthavn skal registreres på samme måte som de tilsvarende objektene hos Avinor. 
 
 * For objekttype Rullebane er regler og skisser for grunnrissreferanse justert
 * Objekttype Taksebanegrense utgår og i stedet registreres objekttype Taksebane med heleid flategeometri. 
-* Objekttype Oppstillingsplass er innført.
+* Objekttype Oppstillingsplattform er innført.
 * Presiseringer om registrering av Lufthavnlys og Helikopterlandingsplass 
 
 
@@ -54,7 +54,8 @@ Se http://sosi.geonorge.no/Standarder/FKB_generell_del/#_generelle_retningslinje
 
 Det er kun klassifisering av objekttype og registering av geometri med metadata (kvalitet og dato) som gjøres ved fotogrammetrisk kartlegging dersom ikke annet er avtalt. 
 
-For heleid flategeometri (Rullebane og Taksebane) må krav til stedfestingsnøyaktighet oppfattes som om det gjelder avgrensningen av flateobjektet. Kodingen med posisjonskvalitet på objektene skal gjenspeile det som er registrert. 
+For heleid flategeometri (Rullebane, Taksebane og Oppstillingsplattform) må krav til stedfestingsnøyaktighet oppfattes som om det gjelder avgrensningen av flateobjektet. 
+Kodingen med posisjonskvalitet på objektene skal gjenspeile det som er registrert. 
 Det innebærer at posisjonskvaliteten til flata ikke kan settes bedre enn den minst nøyaktige delen av avgrensningen til flata.
 
 include::ea_eksport.adoc[]
@@ -97,6 +98,13 @@ Kvalitetskravene gjelder alle nye data som blir etablert i et FKB kartleggingspr
 |NS-EN ISO19157:2013/026/1
 |0 feil
 |Egenkryssinger skal ikke forekomme i FKB-Lufthavn
+
+|Topologisk konsistens
+|Antall ulovlige småpolygoner
+|NS-EN ISO19157:2013/025/1 
+|0 feil
+|Overlapp mellom flater med heleid flategeometri skal ikke forekomme
+
 |===
 
 Krav til logisk konsistens kontrolleres maskinelt vha. SOSI-kontroll, kontroll mot GML-skjema e.l.
@@ -192,7 +200,7 @@ Nedenfor følger en oversikt over hvilken klasse objekttypene i FKB-Lufthavn til
 |2
 |1
 
-|Oppstillingsplass
+|Oppstillingsplattform
 |2
 |2
 |1

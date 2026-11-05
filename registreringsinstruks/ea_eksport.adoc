@@ -172,7 +172,7 @@ Skal registreres som lukket areal (heleid flategeometri).
 
 Taksebaner skal normalt v&#230;re knyttet til en Rullebane og/eller en Oppstillingsplattform. I overgangen mellom Taksebane og Rullebane/Oppstillingsplattform skal det benyttes lik avgrensning (ikke overlapp eller gap mellom flatene)
 
-Registreres ytterkant taksebaneoppmerking. Der det ikke er oppmerking registreres asfaltkant. 
+Taksebane avgrenses av ytterkant taksebaneoppmerking. Der det ikke er oppmerking registreres asfaltkant. 
 
 Taksebane kan ogs&#229; ligge mellom rullebaner eller langs rullebane. Det kan ogs&#229; v&#230;re taksebane i omr&#229;det utenfor rullebanen ved snuplass i enden av rullebanen (vendehammeren).
 
@@ -337,7 +337,7 @@ Skal registreres som lukket areal (heleid flategeometri).
 
 Oppstillingsplattform vil vanligvis v&#230;re knyttet til en eller flere Taksebaner. I overgangen mellom Oppstillingsplattform og Taksebane skal det benyttes lik avgrensning (ikke overlapp eller gap mellom flatene)
 
-Oppstillingsplattformen starter ofte ved &#171;Grense for man&#248;vreringsomr&#229;de&#187; eller &#171;Venteposisjon&#187; og f&#248;res fram til oppstillingsplattformkant, bygninger eller sikkerhetslinje. Der det ikke er kantoppmerking kan det registreres langs ytterkant av fast dekke dersom det er en naturlig kant p&#229; oppstillingsplattformen.
+Oppstillingsplattformen starter ofte ved &#171;Grense for man&#248;vreringsomr&#229;de&#187; (tykk r&#248;dmalt linje med hvit kontrastmaling p&#229; begge sider) eller &#171;Venteposisjon&#187; (to heltrukne gulmalte linjer og to gulmalte stiplede linjer) og f&#248;res fram til oppstillingsplattformkant, bygninger eller sikkerhetslinje. Der det ikke er kantoppmerking kan det registreres langs ytterkant av fast dekke dersom det er en naturlig kant p&#229; oppstillingsplattformen.
 
  
  
@@ -364,7 +364,7 @@ image::figurer/oppstillingsplattform.png[link=figurer/oppstillingsplattform.png,
 |Påkrevd registrering
  
 |FKB grunnrissreferanse
-|Langside: Ytterkant oppmerking kantstripe,Kortside: Gjennom Terskelpunktet (LufthavnFastmerke) evt. midten oppmerking terskelbar
+|Oppmerking, dekkekant
  
 |FKB høydereferanse
 |Terreng/dekke
@@ -521,7 +521,7 @@ image::figurer/helikopterlandingsplass_firkant.png[link=figurer/helikopterlandin
 |Opsjonell registrering
  
 |FKB grunnrissreferanse
-|Oppmerking
+|Oppmerking, dekkekant
  
 |FKB høydereferanse
 |Dekke landingsplass
@@ -646,7 +646,7 @@ image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/fig
  
 [discrete]
 ==== Tilleggsinformasjon for fotogrammetrisk registrering
-Alle lufthavnlys klassifiseres som Annen lufthavnbelysning (..LHLYSTYPE 99) dersom det ikke blir levert manus for klassifisering i de forskjellige lufthavnlystypene. 
+Alle nye lufthavnlys klassifiseres som Annen lufthavnbelysning (..LHLYSTYPE 99) dersom det ikke blir levert manus for klassifisering i de forskjellige lufthavnlystypene. Ved fotogrammetrisk ajourhold skal kode for lufthavnlys fra tidligere kartlagt Lufthavnlys-objekt beholdes.  
 
 I kartleggingsprosjekter der Avinor (lufthavneier) ikke deltar som oppdragsgiver skal det, hvis annet ikke avtales, kun registreres lufthavnlys utenfor lufthavnen.
  
@@ -789,7 +789,7 @@ I kartleggingsprosjekter der Avinor (lufthavneier) ikke deltar som oppdragsgiver
  
 [discrete]
 ===== Lufthavnlystype - Kodenavn: Annen lufthavnbelysning
-*Definisjon:* Alle lufthavnlys registreres med denne koden dersom det ikke er levert manus for klassifisering
+*Definisjon:* Lystypekode 99: Alle lufthavnlys registreres med denne koden dersom det ikke er levert manus for klassifisering
  
 .Annen eller uklassifisert belysning i forbindelse med lufthavn.
 image::figurer/lys_registrering.png[link=figurer/lys_registrering.png, Alt="Annen eller uklassifisert belysning i forbindelse med lufthavn."]
@@ -798,7 +798,7 @@ image::figurer/lys_registrering.png[link=figurer/lys_registrering.png, Alt="Anne
  
 [discrete]
 ===== Lufthavnlystype - Kodenavn: Hinderlys
-*Definisjon:* Lys p&#229; p&#229; objekter som kan v&#230;re til hinder for luftfart&#248;yer p&#229; bakken, landing/letting eller i lufta. Hinderlysene kan ligge p&#229; terrenget eller v&#230;re montert i stolper, master, bygninger eller andre konstruksjoner.  
+*Definisjon:* Lystypekode 54: Lys p&#229; p&#229; objekter som kan v&#230;re til hinder for luftfart&#248;yer p&#229; bakken, landing/letting eller i lufta. Hinderlysene kan ligge p&#229; terrenget eller v&#230;re montert i stolper, master, bygninger eller andre konstruksjoner.  
  
 .Eksempel på registrering av hinderlys i stolpe.
 image::figurer/hinderlys.png[link=figurer/hinderlys.png, Alt="Eksempel på registrering av hinderlys i stolpe."]
@@ -807,16 +807,16 @@ image::figurer/hinderlys.png[link=figurer/hinderlys.png, Alt="Eksempel på regis
  
 [discrete]
 ===== Lufthavnlystype - Kodenavn: Innflygningsblinkfyr
-*Definisjon:* Innflygingsblinkfyr kan v&#230;re plassert p&#229; samme stolpe som innflygingslysene, eller st&#229; separat, men vil uansett st&#229; p&#229; linje i forlengelse av rullebanens senterlinje
+*Definisjon:* Lystypekode 16: Innflygingsblinkfyr kan v&#230;re plassert p&#229; samme stolpe som innflygingslysene, eller st&#229; separat, men vil uansett st&#229; p&#229; linje i forlengelse av rullebanens senterlinje
  
-.Figur som viser typisk plassering av blinkfyr (lystype 16) og innflygningslys med høy (lystype 14) og lav (lystype 14) intensitet
-image::figurer/blinkfyr.png[link=figurer/blinkfyr.png, Alt="Figur som viser typisk plassering av blinkfyr (lystype 16) og innflygningslys med høy (lystype 14) og lav (lystype 14) intensitet"]
+.Figur som viser typisk plassering av blinkfyr (lystype 16) og innflygningslys med høy (lystype 14) og lav (lystype 15) intensitet
+image::figurer/blinkfyr.png[link=figurer/blinkfyr.png, Alt="Figur som viser typisk plassering av blinkfyr (lystype 16) og innflygningslys med høy (lystype 14) og lav (lystype 15) intensitet"]
  
  
  
 [discrete]
 ===== Lufthavnlystype - Kodenavn: Sirklingslys
-*Definisjon:* Lys som visuelt leder piloten i rett kurs under sirklingsprosedyrer, farge hvit blinklys eller fast gult lys.
+*Definisjon:* Lystypekode 12: Lys som visuelt leder piloten i rett kurs under sirklingsprosedyrer, farge hvit blinklys eller fast gult lys.
  
 .Ekspempel på registrering av sirklingslys
 image::figurer/sirklingslys.png[link=figurer/sirklingslys.png, Alt="Ekspempel på registrering av sirklingslys"]
@@ -825,7 +825,7 @@ image::figurer/sirklingslys.png[link=figurer/sirklingslys.png, Alt="Ekspempel p�
  
 [discrete]
 ===== Lufthavnlystype - Kodenavn: Innflygningsledelys
-*Definisjon:* Gir en forsterket visuell referanse langs en spesiell innflygingsl&#248;ype, f.eks for &#229; unng&#229; hinder.
+*Definisjon:* Lystypekode 13: Gir en forsterket visuell referanse langs en spesiell innflygingsl&#248;ype, f.eks for &#229; unng&#229; hinder.
  
 .Eksempel på registrering av innflygningsledelys
 image::figurer/innflygningsledelys.png[link=figurer/innflygningsledelys.png, Alt="Eksempel på registrering av innflygningsledelys"]
@@ -834,7 +834,7 @@ image::figurer/innflygningsledelys.png[link=figurer/innflygningsledelys.png, Alt
  
 [discrete]
 ===== Lufthavnlystype - Kodenavn: Innflygningslys, høy intensitet
-*Definisjon:* Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). H&#248;yintense lys peker i innflyingsretningen.
+*Definisjon:* Lystypekode 14: Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). H&#248;yintense lys peker i innflyingsretningen.
  
 .Eksempel på registrering av innflygningslys på tverrbar
 image::figurer/innflygningslys.png[link=figurer/innflygningslys.png, Alt="Eksempel på registrering av innflygningslys på tverrbar"]
@@ -843,7 +843,7 @@ image::figurer/innflygningslys.png[link=figurer/innflygningslys.png, Alt="Eksemp
  
 [discrete]
 ===== Lufthavnlystype - Kodenavn: Innflygningslys, lav intensitet
-*Definisjon:* Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). Lavintense lys sitter litt bak og opp for de h&#248;yintense.
+*Definisjon:* Lystypekode 15: Innflygingslys er spesielt utformet for &#229; f&#248;re fly til landingssonen/terskel. Lysene st&#229;r p&#229; en rekke langs innflygingen, avbrutt av lyslinjer p&#229; tvers av innflygingen (tverrbarer). Lavintense lys sitter litt bak og opp for de h&#248;yintense.
  
 .Bilde som viser typisk plassering av lavintenst lys
 image::figurer/innflygningslysLav.png[link=figurer/innflygningslysLav.png, Alt="Bilde som viser typisk plassering av lavintenst lys"]
