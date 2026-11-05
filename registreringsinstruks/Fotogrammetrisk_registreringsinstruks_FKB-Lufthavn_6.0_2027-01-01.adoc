@@ -1,7 +1,7 @@
 :datasett: FKB-Lufthavn
 :versjon: 6.0
 :underversjon: 2027-01-01
-:publisert: 2026-11-15
+:publisert: 2026-11-06
 :reginstr-type: Fotogrammetrisk
 // Forrige versjon av dokumentet
 :versjon-erstatter: 5.0
