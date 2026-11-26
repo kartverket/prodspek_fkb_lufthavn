@@ -1,13 +1,14 @@
 :datasett: FKB-Lufthavn
 :versjon: 6.0
-:publisert: 2026-10-23
+:publisert: 2026-12-01
 :metadata-url: https://kartkatalog.geonorge.no/metadata/fkb-lufthavn/23dfcc33-fb04-4898-aa88-68b49c4bfea7
 :versjon-forrige: 5.0.2
 :skjemaversjon: 6.0
 :versjon-erstattet-av: 6.0
 :underversjon: 2027-01-01
 :underversjon-forrige: 2022-01-01
-:dokumentstatus: 2
+:reginst-dato: 2027-01-01
+:dokumentstatus: 1
 // All informasjon i hode over denne linja må fylles ut for hvert datasett. 
 include::../felles_prodspek/filhode.adoc[]
 
@@ -53,7 +54,7 @@ For endringer lenger tilbake i historikken henvises det til endringsloggen for d
 
 Hovedformålet med endringene innført i versjon 6.0 er å få til bedre samsvar med Avinors mer detaljerte produktspesifikasjon for Lufthavn. Endringene omfatter:
 
-* Justert definisjon og illustrerende bilde for Rullebane
+* Justert illustrerende bilde for Rullebane slik at det kommer fram at hele rullebanens lengde skal inngå
 * Fjernet objekttype Taksebanegrense og innført objekttype Taksebane med flategeometri i stedet
 * Innført ny objekttype for Oppstillingsplattform
 * Oppdatert kap.6 om referanserammer med henvisning til FKB Generell del.
@@ -106,7 +107,9 @@ Lufthavn
 basisData
 
 === Sammendrag
-FKB-Lufthavn omfatter et begrenset utvalg av objekttyper for lufthavner som skal registreres og forvaltes i FKB. Avinor har en mer detaljert spesifikasjon som benyttes for datafangst og forvaltning av data for Avinors egne lufthavner. Data etter denne spesifikasjonen skal kunne avledes fra Avinors data.
+FKB-Lufthavn omfatter et begrenset utvalg av objekttyper for lufthavner som skal registreres og forvaltes i FKB. 
+Avinor har en mer detaljert spesifikasjon som benyttes for datafangst og forvaltning av data for Avinors egne lufthavner. 
+Data etter denne spesifikasjonen skal kunne avledes fra Avinors data.
 
 === Formål
 
@@ -130,13 +133,16 @@ include::../felles_prodspek/kap4_omfang.adoc[]
 <<<
 
 == Innhold og struktur
+
+*Omfang:* Hele datasettet
+
 // Eksport fra EA
 include::modellRapport.adoc[]
 
 == Referansesystem
 
-Romlige referansesystem for håndteres likt for alle FKB-datasett. 
-Se https://sosi.geonorge.no/Standarder/FKB_generell_del/#_romlige_referansesystem[Vedlegg B i FKB Generell del] for nærmere beskrivelse. 
+Romlige referansesystem håndteres likt for alle FKB-datasett. 
+Se https://sosi.geonorge.no/Standarder/FKB_generell_del/#_romlige_referansesystem[beskrivelse av romlige referansesystemer i FKB Generell del] for nærmere beskrivelse. 
 Data ihht. denne standarden skal håndteres i tråd med disse beskrivelsene.
 
 == Kvalitet
