@@ -4,11 +4,11 @@
  
 [[rullebane]]
 === Objekttype: Rullebane
-*Definisjon fra FKB produktspesifikasjon*: omr&#229;de definert som en lufthavns rullebane 
+*Definisjon fra FKB produktspesifikasjon*: avgrenset, rektangul&#230;rt omr&#229;de p&#229; en flyplass p&#229; land innrettet for landing og avgang med luftfart&#248;yer
  
  
 .Illustrasjon fra produktspesifikasjon av Rullebane
-image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_rullebane.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_rullebane.png, Alt="Illustrasjon fra produktspesifikasjon: Rullebane"]
+image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_rullebane.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_rullebane.png, Alt="Illustrasjon fra produktspesifikasjon: Rullebane"]
  
  
 [discrete]
@@ -163,7 +163,7 @@ image::figurer/rullebane_avgrensning.png[link=figurer/rullebane_avgrensning.png,
  
  
 .Illustrasjon fra produktspesifikasjon av Taksebane
-image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_taksebane.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_taksebane.png, Alt="Illustrasjon fra produktspesifikasjon: Taksebane"]
+image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_taksebane.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_taksebane.png, Alt="Illustrasjon fra produktspesifikasjon: Taksebane"]
  
  
 [discrete]
@@ -328,7 +328,7 @@ image::figurer/taksebane_vendehammer.png[link=figurer/taksebane_vendehammer.png,
  
  
 .Illustrasjon fra produktspesifikasjon av Oppstillingsplattform
-image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_oppstillingsplattform.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_oppstillingsplattform.png, Alt="Illustrasjon fra produktspesifikasjon: Oppstillingsplattform"]
+image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_oppstillingsplattform.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_oppstillingsplattform.png, Alt="Illustrasjon fra produktspesifikasjon: Oppstillingsplattform"]
  
  
 [discrete]
@@ -484,7 +484,7 @@ image::figurer/oppstillingsplattform.png[link=figurer/oppstillingsplattform.png,
  
  
 .Illustrasjon fra produktspesifikasjon av Helikopterlandingsplass
-image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_helikopterlandingsplass.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_helikopterlandingsplass.png, Alt="Illustrasjon fra produktspesifikasjon: Helikopterlandingsplass"]
+image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_helikopterlandingsplass.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_helikopterlandingsplass.png, Alt="Illustrasjon fra produktspesifikasjon: Helikopterlandingsplass"]
  
  
 [discrete]
@@ -641,7 +641,7 @@ image::figurer/helikopterlandingsplass_firkant.png[link=figurer/helikopterlandin
  
  
 .Illustrasjon fra produktspesifikasjon av Lufthavnlys
-image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_lufthavnlys.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/5.1/figurer/objtype_lufthavnlys.png, Alt="Illustrasjon fra produktspesifikasjon: Lufthavnlys"]
+image::https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_lufthavnlys.png[link=https://skjema.geonorge.no/SOSI/produktspesifikasjon/FKB-Lufthavn/6.0/figurer/objtype_lufthavnlys.png, Alt="Illustrasjon fra produktspesifikasjon: Lufthavnlys"]
  
  
 [discrete]

@@ -1,7 +1,7 @@
 :datasett: FKB-Lufthavn
 :versjon: 6.0
 :underversjon: 2027-01-01
-:publisert: 2026-11-06
+:publisert: 2026-12-01
 :reginstr-type: Fotogrammetrisk
 // Forrige versjon av dokumentet
 :versjon-erstatter: 5.0
@@ -10,7 +10,7 @@
 :versjon-ny: 6.0
 :underversjon-ny: 2027-01-01
 // Dokumentstatus styrer skriving av dokument metadata i filhode.adoc. 1 - Gyldig, 2 - Høring, 3 - Erstattet
-:dokumentstatus: 2
+:dokumentstatus: 1
 :geonorgeKodelister-url: https://register.geonorge.no/sosi-kodelister/fkb/lufthavn/5.0
 
 
