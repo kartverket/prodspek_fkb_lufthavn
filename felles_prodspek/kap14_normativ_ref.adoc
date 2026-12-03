@@ -7,7 +7,7 @@ Disse standardene setter eksplisitte krav til dataene i henhold til denne produk
 *[G]* : https://register.geonorge.no/standarder/sosi/standarder-geografisk-informasjon/geodatakvalitet[Geodatakvalitet, versjon 1.0 2015]
 
 [#PABG]
-*[PABG]* : https://register.geonorge.no/standarder/sosi/standarder-geografisk-informasjon/produksjon-av-basis-geodata[Produksjon av basis geodata, versjon 3.0 2023]
+*[PABG]* : https://register.geonorge.no/standarder/sosi/standarder-geografisk-informasjon/produksjon-av-basis-geodata[Produksjon av basis geodata, versjon 3.0 2026]
 
 
 === Andre referanser

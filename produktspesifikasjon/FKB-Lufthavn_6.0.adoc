@@ -1,6 +1,6 @@
 :datasett: FKB-Lufthavn
 :versjon: 6.0
-:publisert: 2026-12-01
+:publisert: 2026-12-03
 :metadata-url: https://kartkatalog.geonorge.no/metadata/fkb-lufthavn/23dfcc33-fb04-4898-aa88-68b49c4bfea7
 :versjon-forrige: 5.0.2
 :skjemaversjon: 6.0
@@ -59,7 +59,7 @@ Hovedformålet med endringene innført i versjon 6.0 er å få til bedre samsvar
 * Justert illustrerende bilde for Rullebane slik at det kommer fram at hele rullebanens lengde skal inngå
 * Fjernet objekttype Taksebanegrense og innført objekttype Taksebane med flategeometri i stedet
 * Innført ny objekttype for Oppstillingsplattform
-* Oppdatert kap.6 om referanserammer med henvisning til FKB Generell del.
+* Erstattet innholdet i kap.6 om referanserammer med normativ henvisning til FKB Generell del
 
 
 <<<
@@ -143,7 +143,7 @@ include::modellRapport.adoc[]
 
 == Referansesystem
 
-Romlige referansesystem håndteres likt for alle FKB-datasett. 
+Romlige referansesystem håndteres likt for alle FKB-datasett og skal følge FKB Generell del <<FKB>>.
 Se https://sosi.geonorge.no/Standarder/FKB_generell_del/#_romlige_referansesystem[beskrivelse av romlige referansesystemer i FKB Generell del] for nærmere beskrivelse. 
 Data ihht. denne standarden skal håndteres i tråd med disse beskrivelsene.
 
@@ -204,7 +204,9 @@ GML-realiseringen følger kravene i "Realisering i GML-format 5.0" <<SOSI-GML>>.
 
 == Vedlegg B - SOSI-format-realisering
 
-SOSI-realiseringen følger kravene i "Realisering i SOSI-foramt 5.0" <<SOSI-FORMAT>>. Se også FKB Generell del <<FKB>> for beskrivelse av håndtering av flater med heleid geometri. Under en utlisting av SOSI-formatrealiseringen:
+SOSI-realiseringen følger kravene i "Realisering i SOSI-format 5.1" <<SOSI-FORMAT>>. 
+Se også FKB Generell del <<FKB>> for beskrivelse av håndtering av flater med heleid geometri. 
+Under en utlisting av SOSI-formatrealiseringen:
 
 include::SOSIformatRealisering.adoc[]
 
