@@ -456,6 +456,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </ul>
 </li>
 <li><a href="#_normative_referanser">1.4. Normative referanser</a></li>
+<li><a href="#_andre_referanser">1.5. Andre referanser</a></li>
 </ul>
 </li>
 <li><a href="#_definisjoner_og_forkortelser">2. Definisjoner og forkortelser</a>
@@ -653,6 +654,9 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="sect2">
 <h3 id="_innledning">1.1. Innledning</h3>
 <div class="paragraph">
+<p>FKB-Lufthavn er en FKB-produktspesifikasjon. Det innebærer at beskrivelsene og kravene som er definert i FKB Generell del <a href="#FKB">[FKB]</a> gjelder for denne produktspesifikasjonen.</p>
+</div>
+<div class="paragraph">
 <p>FKB-Lufthavn omfatter et begrenset utvalg av objekttyper for lufthavner som skal registreres og forvaltes i FKB.
 Produktspesifikasjonen brukes for kartlegging av Forsvarets lufthavner samt flere private lufthavner.
 Avinor har en mer detaljert spesifikasjon som benyttes for datafangst og forvaltning av data for Avinors egne lufthavner.
@@ -742,17 +746,27 @@ For endringer lenger tilbake i historikken henvises det til endringsloggen for d
 </div>
 <div class="sect2">
 <h3 id="_normative_referanser">1.4. Normative referanser</h3>
+<div class="paragraph">
+<p>Disse standardene setter eksplisitte krav til dataene i henhold til denne produktspesifikasjonen og regnes som normative referanser</p>
+</div>
 <div id="FKB" class="paragraph">
 <p><strong>[FKB]</strong> : <a href="https://sosi.geonorge.no/Standarder/FKB_generell_del">SOSI abstrakte spesifikasjoner – FKB generell del, versjon 5.2 2027-01-01</a></p>
 </div>
 <div id="G" class="paragraph">
 <p><strong>[G]</strong> : <a href="https://register.geonorge.no/standarder/sosi/standarder-geografisk-informasjon/geodatakvalitet">Geodatakvalitet, versjon 1.0 2015</a></p>
 </div>
-<div id="ISO-METADATA" class="paragraph">
-<p><strong>[ISO-METADATA]</strong> : 19115-1:2015 Geographic information - Metadata - Part 1: Fundamentals og 19115-2:2015 Geographic information - Metadata - Part 2: Extensions for acquisition and processing</p>
-</div>
 <div id="PABG" class="paragraph">
 <p><strong>[PABG]</strong> : <a href="https://register.geonorge.no/standarder/sosi/standarder-geografisk-informasjon/produksjon-av-basis-geodata">Produksjon av basis geodata, versjon 3.0 2023</a></p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_andre_referanser">1.5. Andre referanser</h3>
+<div class="paragraph">
+<p>FKB-data og FKB-produktspesifkasjonene er i tillegg bygget på rammeverket definert av standardene under,
+men det er ikke definert eksplisitte krav knyttet til disse standardene så de regnes ikke som normative referanser.</p>
+</div>
+<div id="ISO-METADATA" class="paragraph">
+<p><strong>[ISO-METADATA]</strong> : 19115-1:2015 Geographic information - Metadata - Part 1: Fundamentals og 19115-2:2015 Geographic information - Metadata - Part 2: Extensions for acquisition and processing</p>
 </div>
 <div id="SOSI-UML" class="paragraph">
 <p><strong>[SOSI-UML]</strong> : <a href="https://register.geonorge.no/standarder/sosi/del-1-generell-del/regler-for-uml-modellering">SOSI Regler for UML-modellering, versjon 5.1 2020</a></p>
@@ -2427,10 +2441,7 @@ Data ihht. denne standarden skal håndteres i tråd med disse beskrivelsene.</p>
 <p>FKB er detaljerte kartdata med en nøyaktighet på typisk 10 cm - 1 m og kan egne seg som datagrunnlag  i f.eks. beredskap, analyse, planlegging og prosjektering i tillegg til å fungere som et topografisk grunnkart.</p>
 </div>
 <div class="paragraph">
-<p>Den dominerende datafangstmetoden for FKB-data er fotogrammetrisk registrering. For fotogrammetrisk registrering er det angitt detaljerte kvalitetskrav. Se <a href="https://sosi.geonorge.no/registreringsinstrukser/FKB-Lufthavn/6.0_{reginst_dato}">fotogrammetrisk registreringsinstruks for FKB-Lufthavn 6.0</a>.</p>
-</div>
-<div class="paragraph">
-<p>Fotogrammetrisk datafangst skal gjøres i henhold til standarden Produksjon av Basis Geodata <a href="#PABG">[PABG]</a>. Kvalitetskravene til dataene ved datafangsten angis og kontrolleres i henhold til standarden Geodatakvalitet <a href="#G">[G]</a>.</p>
+<p>For fotogrammetrisk registrering er det angitt detaljerte kvalitetskrav. Kvalitetskravene til dataene ved denne datafangsten angis og kontrolleres i henhold til standarden Geodatakvalitet <a href="#G">[G]</a>.</p>
 </div>
 <div class="paragraph">
 <p>FKB vil ofte også inneholde data fra andre datakilder, for eksempel data etablert gjennom kommunal/offentlig saksbehandling, innmelding fra publikum eller digitalisert fra ortofoto. Se kapittel 9 for en nærmere beskrivelse av datakilder ved vedlikehold av FKB-data.</p>
@@ -2453,7 +2464,11 @@ Data ihht. denne standarden skal håndteres i tråd med disse beskrivelsene.</p>
 <div class="sect2">
 <h3 id="_registeringsinstruks">8.2. Registeringsinstruks</h3>
 <div class="paragraph">
-<p>Fotogrammetrisk datafangst er den dominerende datafangstmetoden for FKB-Lufthavn 6.0. Se <a href="https://sosi.geonorge.no/registreringsinstrukser/FKB-Lufthavn/6.0_{reginst_dato}/Fotogrammetrisk_2022-01-01">fotogrammetrisk registreringsinstruks for FKB-Lufthavn 6.0</a>.</p>
+<p>Fotogrammetrisk datafangst er den dominerende datafangstmetoden for FKB-Lufthavn 6.0.
+Se <a href="https://sosi.geonorge.no/registreringsinstrukser/FKB-Lufthavn/6.0_2027-01-01">fotogrammetrisk registreringsinstruks for FKB-Lufthavn 6.0</a>.</p>
+</div>
+<div class="paragraph">
+<p>Fotogrammetrisk datafangst skal gjøres i henhold til standarden Produksjon av Basis Geodata <a href="#PABG">[PABG]</a>.</p>
 </div>
 </div>
 </div>
@@ -2462,7 +2477,7 @@ Data ihht. denne standarden skal håndteres i tråd med disse beskrivelsene.</p>
 <h2 id="_datavedlikehold">9. Datavedlikehold</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>FKB-data vedlikeholdes gjennom 3 prosesser. Det henvises til Geovekst veiledningsmateriell for nærmere beskrivelse av vedlikeholdsopplegget <a href="#GEO-VEIL">[GEO-VEIL]</a></p>
+<p>FKB-data vedlikeholdes gjennom 3 prosesser. Se FKB Generell del <a href="#FKB">[FKB]</a> for nærmere beskrivelse.</p>
 </div>
 <div class="sect2">
 <h3 id="_vedlikeholdsinformasjon_kartleggingsprosjekter">9.1. Vedlikeholdsinformasjon Kartleggingsprosjekter</h3>
@@ -3637,7 +3652,7 @@ av denne lisensen og ikke kan viderebrukes</p>
 <div id="footer">
 <div id="footer-text">
 Versjon 6.0<br>
-Last updated 2026-11-26 13:22:19 +0100
+Last updated 2026-12-03 09:26:23 +0100
 </div>
 </div>
 </body>

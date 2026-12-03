@@ -1,14 +1,22 @@
+Disse standardene setter eksplisitte krav til dataene i henhold til denne produktspesifikasjonen og regnes som normative referanser
+
 [#FKB]
 *[FKB]* : {fkbGenerellDel-url}[SOSI abstrakte spesifikasjoner – FKB generell del, versjon 5.2 2027-01-01]
 
 [#G]
 *[G]* : https://register.geonorge.no/standarder/sosi/standarder-geografisk-informasjon/geodatakvalitet[Geodatakvalitet, versjon 1.0 2015]
 
-[#ISO-METADATA]
-*[ISO-METADATA]* : 19115-1:2015 Geographic information - Metadata - Part 1: Fundamentals og 19115-2:2015 Geographic information - Metadata - Part 2: Extensions for acquisition and processing
-
 [#PABG]
 *[PABG]* : https://register.geonorge.no/standarder/sosi/standarder-geografisk-informasjon/produksjon-av-basis-geodata[Produksjon av basis geodata, versjon 3.0 2023]
+
+
+=== Andre referanser
+
+FKB-data og FKB-produktspesifkasjonene er i tillegg bygget på rammeverket definert av standardene under, 
+men det er ikke definert eksplisitte krav knyttet til disse standardene så de regnes ikke som normative referanser. 
+
+[#ISO-METADATA]
+*[ISO-METADATA]* : 19115-1:2015 Geographic information - Metadata - Part 1: Fundamentals og 19115-2:2015 Geographic information - Metadata - Part 2: Extensions for acquisition and processing
 
 [#SOSI-UML]
 *[SOSI-UML]* : https://register.geonorge.no/standarder/sosi/del-1-generell-del/regler-for-uml-modellering[SOSI Regler for UML-modellering, versjon 5.1 2020]
@@ -21,8 +29,4 @@
 
 [#SOSI-GML]
 *[SOSI-GML]* : https://register.geonorge.no/standarder/sosi/del-1-generell-del/realisering-i-gml-format[SOSI Realisering i GML-format, versjon 5.0 2018]
-
-
-
-
 

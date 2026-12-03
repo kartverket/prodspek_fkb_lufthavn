@@ -16,6 +16,8 @@ include::../felles_prodspek/filhode.adoc[]
 == Innledning, historikk og endringslogg
 
 === Innledning
+FKB-Lufthavn er en FKB-produktspesifikasjon. Det innebærer at beskrivelsene og kravene som er definert i FKB Generell del <<FKB>> gjelder for denne produktspesifikasjonen.
+
 FKB-Lufthavn omfatter et begrenset utvalg av objekttyper for lufthavner som skal registreres og forvaltes i FKB. 
 Produktspesifikasjonen brukes for kartlegging av Forsvarets lufthavner samt flere private lufthavner.
 Avinor har en mer detaljert spesifikasjon som benyttes for datafangst og forvaltning av data for Avinors egne lufthavner. 
@@ -154,6 +156,7 @@ include::../felles_prodspek/kap7_kvalitet.adoc[]
 
 // Fellesdel
 include::../felles_prodspek/kap8_datafangst.adoc[]
+
 
 == Datavedlikehold
 
