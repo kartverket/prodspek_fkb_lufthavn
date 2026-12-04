@@ -1,13 +1,13 @@
 :datasett: FKB-Lufthavn
 :versjon: 6.0
-:publisert: 2026-12-03
+:publisert: 2026-12-04
 :metadata-url: https://kartkatalog.geonorge.no/metadata/fkb-lufthavn/23dfcc33-fb04-4898-aa88-68b49c4bfea7
 :versjon-forrige: 5.0.2
 :skjemaversjon: 6.0
 :versjon-erstattet-av: 6.0
 :underversjon: 2027-01-01
 :underversjon-forrige: 2022-01-01
-:reginst-dato: 2027-01-01
+:reginst-navn: registreringsinstruks-fotogrammetrisk-fkb-lufthavn
 :dokumentstatus: 1
 // All informasjon i hode over denne linja må fylles ut for hvert datasett. 
 include::../felles_prodspek/filhode.adoc[]
@@ -16,18 +16,19 @@ include::../felles_prodspek/filhode.adoc[]
 == Innledning, historikk og endringslogg
 
 === Innledning
-FKB-Lufthavn er en FKB-produktspesifikasjon. Det innebærer at beskrivelsene og kravene som er definert i FKB Generell del <<FKB>> gjelder for denne produktspesifikasjonen.
+{datasett} er en FKB-produktspesifikasjon. Det innebærer at beskrivelsene og kravene som er definert i FKB Generell del <<FKB>> gjelder for denne produktspesifikasjonen.
 
 FKB-Lufthavn omfatter et begrenset utvalg av objekttyper for lufthavner som skal registreres og forvaltes i FKB. 
 Produktspesifikasjonen brukes for kartlegging av Forsvarets lufthavner samt flere private lufthavner.
 Avinor har en mer detaljert spesifikasjon som benyttes for datafangst og forvaltning av data for Avinors egne lufthavner. 
 Data etter denne spesifikasjonen skal kunne avledes fra Avinors data.
 
+Detaljinformasjon om registrering av de ulike objekttypene i {datasett} er samlet i en {reginstr-url}[fotogrammetrisk registreringsinstruks]. 
+
 Denne produktspesifikasjonen er utarbeidet iht. SOSI produktspesifikasjoner – Krav og godkjenning 5.0 <<SOSI-KRAV>>. 
 UML-modellen som ligger til grunn for innhold i diagrammene og dokumentasjon i kap. 5, følger reglene i SOSI Regler for UML-modellering, versjon 5.1 <<SOSI-UML>>. 
 http://sosi.geonorge.no/veiledere/UML[Denne veilederen] gir hjelp til å lese UML-diagrammene.
 
-Mye av detaljinformasjonen om registrering av de ulike objekttypene i FKB er samlet i egne Fotogrammetriske registreringsinstrukser. 
 
 
 === Historikk

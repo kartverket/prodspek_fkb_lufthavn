@@ -17,12 +17,12 @@ ifdef::backend-pdf[:toc: macro]
 :skjemabase-url: https://skjema.geonorge.no/SOSI/produktspesifikasjon/
 :prodspekbase-url: https://sosi.geonorge.no/produktspesifikasjoner/
 :umlbase-url: https://sosi.geonorge.no/uml-modeller/sosi-del-3-produktspesifikasjoner/
-:reginstrbase-url: https://sosi.geonorge.no/registreringsinstrukser/
+:reginstrbase-url: https://register.geonorge.no/nasjonale-standarder-og-veiledere/kartleggingsinstrukser/
 :fkbGenerellDel-url: https://sosi.geonorge.no/Standarder/FKB_generell_del
 :fkbdatasett: {datasett} {versjon}
 :prodspek-url: {prodspekbase-url}{datasett}
 :uml-url: {umlbase-url}{datasett}/{versjon}
-:reginstr-url: {reginstrbase-url}{datasett}/{skjemaversjon}_{reginst-dato}
+:reginstr-url: {reginstrbase-url}{reginst-navn}
 
 
 = SOSI-standardisert produktspesifikasjon: {fkbdatasett}
