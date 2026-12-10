@@ -5,7 +5,7 @@
 :reginstr-type: Fotogrammetrisk
 // Forrige versjon av dokumentet
 :versjon-erstatter: 5.0
-:underversjon-erstatter: 2024-01-01
+:underversjon-erstatter: 2022-01-01
 // Ny(siste) versjon av dokumentet. Verdiene skal være like versjon/underversjon unntatt for "erstattet-av" dokumenter 
 :versjon-ny: 6.0
 :underversjon-ny: 2027-01-01
