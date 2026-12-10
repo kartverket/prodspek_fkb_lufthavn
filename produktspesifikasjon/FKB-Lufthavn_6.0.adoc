@@ -1,6 +1,6 @@
 :datasett: FKB-Lufthavn
 :versjon: 6.0
-:publisert: 2026-12-04
+:publisert: 2026-12-10
 :metadata-url: https://kartkatalog.geonorge.no/metadata/fkb-lufthavn/23dfcc33-fb04-4898-aa88-68b49c4bfea7
 :versjon-forrige: 5.0.2
 :skjemaversjon: 6.0

@@ -56,7 +56,6 @@ ifeval::[{dokumentstatus} == 1]
 *Denne versjonen erstatter*: {prodspek-url}/{versjon-forrige} +
 
 *Faglig godkjent av*: Geovekst +
-*Formelt godkjent av*: Kartverket +
 
 Vedtatt som standard av Standardiseringskomiteen for Geomatikk 
 
@@ -71,7 +70,6 @@ ifeval::[{dokumentstatus} == 4]
 *Denne versjonen erstatter*: {prodspek-url}/{versjon-forrige} +
 
 *Faglig godkjent av*: Geovekst +
-*Formelt godkjent av*: Kartverket +
 
 Sendt til godkjenning i Standardiseringskomiteen for Geomatikk 
 
