@@ -8,7 +8,7 @@
 :underversjon: 2027-01-01
 :underversjon-forrige: 2022-01-01
 :reginst-navn: registreringsinstruks-fotogrammetrisk-fkb-lufthavn
-:dokumentstatus: 1
+:dokumentstatus: 4
 // All informasjon i hode over denne linja må fylles ut for hvert datasett. 
 include::../felles_prodspek/filhode.adoc[]
 

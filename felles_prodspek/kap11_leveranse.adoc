@@ -1,4 +1,4 @@
-Leveransemetoder og formater for FKB 5.0 er også beskrevet i vedlegg A i {fkbGenerellDel-url}[FKB generell del].
+Leveransemetoder og formater for FKB er også beskrevet i vedlegg A i {fkbGenerellDel-url}[FKB generell del].
 
 === Leveransemetode GML filleveranse
 
@@ -39,9 +39,9 @@ Leveransemetoder og formater for FKB 5.0 er også beskrevet i vedlegg A i {fkbGe
 
 *Formatnavn*: SOSI
 
-*Formatversjon*: 5.0 
+*Formatversjon*: 5.1 
 
-*Formatspesifikasjon*: https://www.kartverket.no/globalassets/geodataarbeid/standardisering/standarder/sosi-del-1-generell-del/realisering-i-sosi-format-5.0-sosi-generell-del.pdf[SOSI Realisering i SOSI-format, versjon 5.0 2018] <<SOSI-FORMAT>>
+*Formatspesifikasjon*: Realisering i SOSI-format, versjon 5.1 2027 <<SOSI-FORMAT>>
 
 *Filstruktur*: Tekstfil 
 

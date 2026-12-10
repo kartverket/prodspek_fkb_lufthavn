@@ -62,6 +62,21 @@ Vedtatt som standard av Standardiseringskomiteen for Geomatikk
 
 endif::[]
 
+ifeval::[{dokumentstatus} == 4]
+
+*Publisert*: {publisert} +
+*Denne versjonen finnes på*: {prodspek-url}/{versjon} +
+*HTML-visning av UML-modellen*: {uml-url} +
+*Nyeste versjon finnes på*: {prodspek-url} +
+*Denne versjonen erstatter*: {prodspek-url}/{versjon-forrige} +
+
+*Faglig godkjent av*: Geovekst +
+*Formelt godkjent av*: Kartverket +
+
+Sendt til godkjenning i Standardiseringskomiteen for Geomatikk 
+
+endif::[]
+
 ****
 
 :skjema-url: {skjemabase-url}{datasett}/{skjemaversjon}
